@@ -1,0 +1,25 @@
+@use 'variables' as *;
+
+// mixin for flex centering
+@mixin flex-center {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+// premium glassmorphism effect with new colors
+@mixin glass-effect {
+  backdrop-filter: blur(12px);
+  background: $color-card-bg;
+  border: 1px solid $color-border;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+// animation mixins
+@mixin animation-fade-in {
+  animation: fade-in-up 0.6s ease forwards;
+}
+
+@mixin animation-slide-in {
+  animation: slide-in-right 0.5s ease forwards;
+}

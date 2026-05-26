@@ -145,8 +145,10 @@ body {
 .hero-image-wrapper img {
   height: 100%;
   width: 100%;
-  object-fit: cover;
-  object-position: right center;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: right center;
+     object-position: right center;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, black 50%);
   mask-image: linear-gradient(to right, transparent 0%, black 50%);
 }
@@ -217,7 +219,8 @@ body {
 
 .card-image-box img {
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
   width: 100%;
 }
@@ -746,7 +749,8 @@ body {
   width: 100%;
   height: 100%;
   min-height: 300px;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 16px 16px 0 0;
 }
 @media (min-width: 768px) {
@@ -844,6 +848,4 @@ body {
   .recipe-section h4 {
     font-size: 1rem;
   }
-}
-
-/*# sourceMappingURL=style.css.map */
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,14 @@
+// blackberry & gold dark theme
+$color-bg-dark: #050303; // вугільно-чорний (основний фон)
+$color-card-bg: rgba(39, 6, 28, 0.7); // насичений темно-фіолетовий (#27061c)
+$color-border: rgba(132, 40, 91, 0.4); // сливовий (#84285b) для рамок
+
+$color-accent-primary: #f4c951; // золотисто-жовтий (для кнопок)
+$color-text-highlight: #f4c951; // золотисто-жовтий (для заголовків та логотипу)
+
+$color-text-main: #efedf5; // блідо-сірий для основного тексту
+$color-text-muted: rgba(239, 237, 245, 0.6); // приглушений текст
+
+// системні кольори (залишаємо стандартні)
+$color-error: #ff4d4d;
+$color-success: #4caf50;
